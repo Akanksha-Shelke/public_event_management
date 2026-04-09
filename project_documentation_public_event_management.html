@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public Event Management System - Project Documentation</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 18mm 14mm;
+        }
+
+        :root {
+            --ink: #111827;
+            --muted: #4b5563;
+            --line: #d1d5db;
+            --accent: #0f172a;
+            --soft: #f3f4f6;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Times New Roman", serif;
+            color: var(--ink);
+            line-height: 1.45;
+            font-size: 14px;
+            background: white;
+        }
+
+        h1, h2, h3, h4, p {
+            margin: 0;
+        }
+
+        .page-break {
+            page-break-before: always;
+        }
+
+        .cover {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            padding: 24px 10px;
+        }
+
+        .cover h1 {
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cover .subtitle {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 14px 0;
+        }
+
+        .cover .line {
+            margin: 8px 0;
+        }
+
+        .members {
+            margin: 22px auto 14px;
+            width: 88%;
+            text-align: left;
+        }
+
+        .members li {
+            margin: 4px 0;
+        }
+
+        .section {
+            margin-top: 22px;
+        }
+
+        .section h2 {
+            font-size: 22px;
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 6px;
+            margin-bottom: 14px;
+        }
+
+        .section h3 {
+            font-size: 18px;
+            margin: 18px 0 10px;
+        }
+
+        .section p {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin: 8px 0 14px 22px;
+        }
+
+        li {
+            margin: 5px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0 18px;
+            font-size: 13px;
+        }
+
+        th, td {
+            border: 1px solid #999;
+            padding: 8px 10px;
+            vertical-align: top;
+        }
+
+        th {
+            background: #e5e7eb;
+            text-align: left;
+        }
+
+        .sign-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .sign-box {
+            padding-top: 26px;
+            border-top: 1px solid #444;
+            text-align: center;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .index-table td:first-child,
+        .index-table th:first-child {
+            width: 70px;
+            text-align: center;
+        }
+
+        .image-block {
+            margin: 18px 0 28px;
+            text-align: center;
+        }
+
+        .image-block img {
+            max-width: 100%;
+            border: 1px solid var(--line);
+        }
+
+        .caption {
+            margin-top: 8px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .note {
+            background: var(--soft);
+            border-left: 4px solid var(--accent);
+            padding: 12px 14px;
+            margin: 12px 0 18px;
+        }
+    </style>
+</head>
+<body>
+    <section class="cover">
+        <p class="subtitle">A PROJECT REPORT SUBMITTED TO</p>
+        <p class="line">Sangamner Nagarpalika Arts, D. J. Malpani Commerce and B. N. Sarda Science College, (Autonomous), Sangamner</p>
+        <p class="line">Affiliated to Savitribai Phule Pune University</p>
+        <p class="subtitle">IN THE PARTIAL FULFILMENT OF THE REQUIREMENT FOR THE</p>
+        <p class="line">DEGREE OF BACHELOR OF COMPUTER SCIENCE</p>
+        <p class="line">With the Major Subject of OJT</p>
+        <h1>Public Event Management System</h1>
+        <p class="subtitle">SUBMITTED BY</p>
+        <ol class="members">
+            <li>Baghel Khushi Ajay</li>
+            <li>Pawase Shreya Vijay</li>
+            <li>Shelke Akanksha Rajaram</li>
+            <li>Illhe Kaveri Sampat</li>
+            <li>Ughade Samrudhhi Santosh</li>
+            <li>Pansare Shruti Bhausaheb</li>
+        </ol>
+        <p class="subtitle">UNDER THE GUIDANCE OF</p>
+        <p class="line">Mr. Kawade S. N.</p>
+        <p class="line">Department of Computer Science</p>
+        <p class="line">March 2026</p>
+    </section>
+
+    <section class="page-break">
+        <div class="section">
+            <h2>Declaration by the Candidates</h2>
+            <p>We hereby declare that the project entitled <strong>"Public Event Management System"</strong> submitted by us for the degree of Bachelor of Computer Science is the record of work carried out by us during the academic year 2025-26 under the guidance of <strong>Mr. Kawade S. N.</strong> This work has not formed the basis for the award of any degree, diploma or similar title in this or any other institution. We further declare that the material obtained from other sources has been duly acknowledged in this report.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Name of Student</th>
+                        <th>Signature</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Baghel Khushi Ajay</td><td></td></tr>
+                    <tr><td>2</td><td>Pawase Shreya Vijay</td><td></td></tr>
+                    <tr><td>3</td><td>Shelke Akanksha Rajaram</td><td></td></tr>
+                    <tr><td>4</td><td>Illhe Kaveri Sampat</td><td></td></tr>
+                    <tr><td>5</td><td>Ughade Samrudhhi Santosh</td><td></td></tr>
+                    <tr><td>6</td><td>Pansare Shruti Bhausaheb</td><td></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="page-break">
+        <div class="section">
+            <h2>Certificate of the Project Guide</h2>
+            <p>This is to certify that the work incorporated in the field project entitled <strong>"Public Event Management System"</strong> submitted by the students listed below was carried out under my guidance. The work is original in nature and the material obtained from other sources has been duly acknowledged in the project report.</p>
+
+            <ol class="members">
+                <li>Baghel Khushi Ajay</li>
+                <li>Pawase Shreya Vijay</li>
+                <li>Shelke Akanksha Rajaram</li>
+                <li>Illhe Kaveri Sampat</li>
+                <li>Ughade Samrudhhi Santosh</li>
+                <li>Pansare Shruti Bhausaheb</li>
+            </ol>
+
+            <div class="sign-grid">
+                <div class="sign-box">Project Guide<br>Mr. Kawade S. N.</div>
+                <div class="sign-box">Head of Department</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-break">
+        <div class="section">
+            <h2>Index</h2>
+            <table class="index-table">
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Title</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Introduction</td></tr>
+                    <tr><td>2</td><td>Problem Statement</td></tr>
+                    <tr><td>3</td><td>Objectives of the System</td></tr>
+                    <tr><td>4</td><td>System Modules</td></tr>
+                    <tr><td>5</td><td>System Design</td></tr>
+                    <tr><td>6</td><td>Implementation Details</td></tr>
+                    <tr><td>7</td><td>Testing</td></tr>
+                    <tr><td>8</td><td>Advantages and Future Enhancement</td></tr>
+                    <tr><td>9</td><td>Bibliography and References</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="page-break">
+        <div class="section">
+            <h2>1] Introduction</h2>
+            <p>Public Event Management System is a web-based application developed to simplify and digitize the management of public events, coordinators, participants and winner certificates. In many organizations or institutions, event-related work is still handled manually through paper records, spreadsheets and disconnected communication. This leads to data duplication, slow coordination, difficulty in tracking participants and limited transparency in result declaration.</p>
+            <p>The system provides a centralized platform where the admin can manage organizations, events, coordinators, team members and winners. Coordinators can register themselves, log in to the system and register participants for different events. Participants can also view winners publicly and download certificates after results are declared.</p>
+            <p>The project is designed to reduce manual work, improve record management, provide fast access to event information and ensure smooth interaction between admin, coordinator and participant. The system also supports certificate generation, which makes result distribution easier and more professional.</p>
+        </div>
+
+        <div class="section">
+            <h2>2] Problem Statement</h2>
+            <ul>
+                <li>Manual event management creates delays and increases paperwork.</li>
+                <li>It becomes difficult to manage multiple events, organizations and participant records together.</li>
+                <li>Tracking coordinator-wise registrations is not easy in a manual process.</li>
+                <li>Winner declaration and certificate distribution take extra effort.</li>
+                <li>There is no single centralized platform for admin, coordinator and participant activities.</li>
+                <li>Maintaining accurate records manually may lead to data loss, duplication and confusion.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>3] Objectives of the System</h2>
+            <ul>
+                <li>To develop a centralized web-based Public Event Management System.</li>
+                <li>To allow admin to manage events, organizations, coordinators and winners effectively.</li>
+                <li>To enable coordinators to register participants for events.</li>
+                <li>To provide public winner information to participants.</li>
+                <li>To generate and download winner certificates digitally.</li>
+                <li>To improve data accuracy, transparency and overall management efficiency.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="page-break">
+        <div class="section">
+            <h2>4] System Modules</h2>
+            <div class="two-col">
+                <div>
+                    <h3>Admin Module</h3>
+                    <ul>
+                        <li>Admin registration and login</li>
+                        <li>Organization management</li>
+                        <li>Coordinator management</li>
+                        <li>Event creation and update</li>
+                        <li>Winner declaration</li>
+                        <li>Certificate generation</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Coordinator Module</h3>
+                    <ul>
+                        <li>Coordinator registration and login</li>
+                        <li>Participant registration for solo/group events</li>
+                        <li>View winners</li>
+                        <li>Download certificate</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="two-col">
+                <div>
+                    <h3>Participant Module</h3>
+                    <ul>
+                        <li>Public participant registration</li>
+                        <li>View winners</li>
+                        <li>Download certificate</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Team Management Module</h3>
+                    <ul>
+                        <li>Maintain internal team member records</li>
+                        <li>Store roles, contact details and responsibilities</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="note">
+                The system mainly follows a three-role flow: <strong>Admin</strong> manages and publishes, <strong>Coordinator</strong> registers participants, and <strong>Participant</strong> views winners and certificates.
+            </div>
+        </div>
+    </section>
+
+    <section class="page-break">
+        <div class="section">
+            <h2>5] System Design</h2>
+
+            <h3>Data Dictionary</h3>
+            <div class="image-block">
+                <img src="public/data_dictionary_part1_narrow_desc.png" alt="Data Dictionary Part 1">
+                <div class="caption">Data Dictionary Part 1: Admin, Organization, Coordinator</div>
+            </div>
+
+            <div class="image-block">
+                <img src="public/data_dictionary_part2_narrow_desc.png" alt="Data Dictionary Part 2">
+                <div class="caption">Data Dictionary Part 2: Team Member, Event, Participant, Winner</div>
+            </div>
+
+            <h3>Use Case Diagram</h3>
+            <div class="image-block">
+                <img src="public/use_case_diagram_public_event_management.png" alt="Use Case Diagram">
+            </div>
+
+            <h3>Activity Diagram</h3>
+            <div class="image-block">
+                <img src="public/activity_diagram_public_event_management_fixed.png" alt="Activity Diagram">
+            </div>
+
+            <h3>Sequence Diagram</h3>
+            <div class="image-block">
+                <img src="public/sequence_diagram_public_event_management_updated.png" alt="Sequence Diagram">
+            </div>
+
+            <h3>Class Diagram</h3>
+            <div class="image-block">
+                <img src="public/class_diagram_public_event_management_simple.png" alt="Class Diagram">
+            </div>
+        </div>
+    </section>
+
+    <section class="page-break">
+        <div class="section">
+            <h2>6] Implementation Details</h2>
+
+            <h3>Software Requirements</h3>
+            <ul>
+                <li>Operating System: Windows 10 / Windows 11</li>
+                <li>Programming Language: PHP</li>
+                <li>Framework: Laravel</li>
+                <li>Frontend Technologies: HTML, CSS, JavaScript, Blade Templates, Tailwind CSS</li>
+                <li>Database: MySQL</li>
+                <li>Web Server: Apache (XAMPP)</li>
+                <li>IDE / Editor: Visual Studio Code</li>
+                <li>Browser: Google Chrome / Microsoft Edge</li>
+            </ul>
+
+            <h3>Hardware Requirements</h3>
+            <ul>
+                <li>Processor: Intel i3 or above</li>
+                <li>RAM: 4 GB or above</li>
+                <li>Storage: 20 GB free space or above</li>
+                <li>Monitor and keyboard for development and operation</li>
+            </ul>
+
+            <h3>Implementation Summary</h3>
+            <p>The project is built using Laravel MVC architecture. Routing is used to connect user requests to controllers. Blade templates are used for frontend rendering. Models are connected to MySQL tables for storing admins, organizations, coordinators, events, participants, winners and team members. Authentication guards are used to separate admin and coordinator login flows. Certificate download is generated in PDF format based on winner and event data.</p>
+        </div>
+    </section>
+
+    <section class="page-break">
+        <div class="section">
+            <h2>7] Testing</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Test Case</th>
+                        <th>Expected Result</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Admin login with valid credentials</td>
+                        <td>Admin should be redirected to dashboard</td>
+                        <td>Pass</td>
+                    </tr>
+                    <tr>
+                        <td>Coordinator registration and login</td>
+                        <td>Coordinator account should be created and allowed to log in</td>
+                        <td>Pass</td>
+                    </tr>
+                    <tr>
+                        <td>Participant registration by coordinator</td>
+                        <td>Participant details should be stored successfully</td>
+                        <td>Pass</td>
+                    </tr>
+                    <tr>
+                        <td>Winner declaration by admin</td>
+                        <td>Winner should appear on winner listing</td>
+                        <td>Pass</td>
+                    </tr>
+                    <tr>
+                        <td>Certificate download</td>
+                        <td>PDF certificate should download correctly</td>
+                        <td>Pass</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>8] Advantages and Future Enhancement</h2>
+            <h3>Advantages</h3>
+            <ul>
+                <li>Centralized event and participant management</li>
+                <li>Reduced manual paperwork</li>
+                <li>Better transparency in result declaration</li>
+                <li>Easy certificate generation and download</li>
+                <li>Improved data storage and retrieval</li>
+            </ul>
+
+            <h3>Future Enhancement</h3>
+            <ul>
+                <li>Add email notifications for coordinators and participants</li>
+                <li>Provide QR-based verification on certificates</li>
+                <li>Add role-based analytics dashboard</li>
+                <li>Support online event registration payments if required</li>
+                <li>Provide mobile responsive advanced reporting module</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="page-break">
+        <div class="section">
+            <h2>9] Bibliography and References</h2>
+            <ul>
+                <li>Laravel Official Documentation - https://laravel.com/docs</li>
+                <li>PHP Official Documentation - https://www.php.net/docs.php</li>
+                <li>MySQL Documentation - https://dev.mysql.com/doc</li>
+                <li>Tailwind CSS Documentation - https://tailwindcss.com/docs</li>
+                <li>Reference project report provided for OJT documentation format</li>
+            </ul>
+        </div>
+    </section>
+</body>
+</html>

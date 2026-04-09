@@ -1,0 +1,596 @@
+Internship Tracking System
+A PROJECT REPORT SUBMITTED TO
+Sangamner Nagarpalika Arts, D. J. Malpani Commerce and B. N. Sarda Science College, (Autonomous) Sangamner
+(Affiliated to Savitribai Phule Pune University)
+IN THE PARTIAL FULFILMENT OF THE REQUIREMENT FOR THE
+DEGREE OF BACHELOR OF Computer Science
+With the Major Subject of OJT
+SUBMITTED BY
+1. Amale Siddhi Hiraman 2. Amale Sudarshan Annasaheb 3. Bhagwat Sagar Balasaheb 4. Deshmukh Pradnya Kisan 5. Ghule Payal Kilas 6. Gosavi Tejas Santosh 7. Kadlag Madhavi Lahanbhau 8. Kokane Kunal Bhausaheb 9. Ugale Ajit Haribhau 10. Varpe vaishnavi vilas 11. Wakchaure Vaishnavi Khandu
+UNDER THE GUIDANCE OF
+Ms.Pawase H.S Computer Science
+March 2026
+
+Declaration by the Candidates
+
+We, hereby, declare that the Project entitled " Internship Tracking System " submitted by us for the degree of Bachelor of Computer Science is the record of work carried out by us during the period from 18 November to10 March under the guidance of Ms.Pawase H.S , our Project Guide, and has not formed the basis for the award of any degree, diploma, associateship, fellowship, titles in this or any other University or other institution of Higher learning. We, further, declare that the material obtained from other sources has been duly acknowledged in the project.
+
+Date:
+
+Place:
+
+Sr. No.
+
+Names of the students
+
+Sign
+
+1. Amale Siddhi Hiraman
+
+2. Amale Sudarshan Annasaheb
+
+3. Bhagwat Sagar Balasaheb
+
+4. Deshmukh Pradnya Kisan
+
+5. Ghule Payal Kilas
+
+6. Gosavi Tejas Santosh
+
+7. Kadlag Madhavi Lahanbhau
+
+8. Kokane Kunal Bhausaheb
+
+9. Ugale Ajit Haribhau
+
+10. Varpe vaishnavi vilas
+
+11. Wakchaure Vaishnavi Khandu
+
+Certificate of the Project Guide
+This is to certify that the work incorporated in the Field Project entitled " Internship Tracking System " submitted by Mr./Ms.
+1. Amale Siddhi Hiraman 2. Amale Sudarshan Annasaheb 3. Bhagwat Sagar Balasaheb 4. Deshmukh Pradnya Kisan 5. Ghule Payal Kilas 6. Gosavi Tejas Santosh 7. Kadlag Madhavi Lahanbhau 8. Kokane Kunal Bhausaheb 9. Ugale Ajit Haribhau 10. Varpe vaishnavi vilas 11. Wakchaure Vaishnavi Khandu
+was carried out under my guidance. Such material obtained from other sources has been duly acknowledged in the Field Project.
+
+Date: Place:
+
+(Name and Signature of Field Project Guide)
+
+Project Completion Certificate
+This is to certify that the Field Project report entitled "Internship Tracking System" in the major subject mini project was prepared 1.Amale Siddhi Hiraman,2.Bhagwat Sagar Balasaheb,3.Deshmukh Pradnya Kisan,4.Ghule Payal Kilas,5.Gosavi Tejas Santosh,6.Kadlag Madhavi Lahanbhau,7.Kokane Kunal Bhausaheb,8.Ugale Ajit Haribhau,9.Varpe vaishnavi vilas ,10.Wakchaure Vaishnavi Khandu,11. Amale Sudarshan Annasaheb of Class T.Y.B.Sc.Computer Science (SEM-VI ) under my guidance for the academic year 2025-26. This project report is based on the fieldwork carried out by them. The material obtained from sources has been duly acknowledged in the report. This Field Project is completed to fulfil the requirement of a Bachelor's Degree for the academic year 2025-26.
+
+Project Guide
+
+Head of the Department
+
+Internal Examiner
+
+External Examiner
+
+INDEX
+
+Sr.No. Title
+
+1.
+
+Introduction
+
+- Problem Statement
+
+- Objective of the System
+
+2.
+
+System Design
+
+- Data Dictionary
+
+- Entity Relationship Diagram
+
+3.
+
+Implementation details
+
+- Software-Hardware specifications
+
+4.
+
+Coding
+
+5.
+
+Input-Output Screens and Reports
+
+6.
+
+Testing
+
+7.
+
+Advantages and Future Enhancement of the System
+
+8.
+
+Bibliography and References
+
+1]Introduction :
+Internships play an important role in helping students gain practical knowledge and real-world industry experience. In many colleges, the process of managing internships is still handled manually using paperwork, spreadsheets, and physical records. This traditional method often leads to problems such as data loss, lack of transparency, difficulty in tracking student progress, and inefficient communication between students, teachers, and administrators.
+The Internship Tracking System is a web-based application designed to digitalize and simplify the entire internship management process within a college or educational institution. The system allows students to apply for internships, upload necessary documents such as offer letters and completion certificates, and maintain a daily internship diary. Teachers can review internship applications, approve or reject requests, assign batch numbers, and verify student internship activities. The Super Admin manages the institutional structure by adding departments, faculty, classes, and assigning teachers accordingly.
+The main goal of this system is to create a centralized platform where all internship-related activities can be managed efficiently. By using this system, colleges can easily track which students are doing internships, which companies they are working with, and how their internship progress is being monitored.
+The system also introduces an organized academic hierarchy where the Super Admin manages departments, each department contains multiple faculties, each faculty contains classes, and teachers are assigned to specific classes. Students belong to these classes and submit their internship details through the system.
+Another important feature of the system is batch management. Students who are working in the same company are automatically grouped into the same internship batch. This helps teachers manage and monitor students more efficiently.
+The system also improves transparency and communication between students and teachers. Students can upload their internship documents, submit daily reports, and track their internship status, while teachers can monitor progress and verify submissions directly through the system.
+By implementing the Internship Tracking System, the institution can reduce manual work, improve record management, and ensure better monitoring of student internship activities. The system provides a structured, reliable, and user-friendly platform for managing internships in an organized and efficient manner.
+
+A] Problem Statement :
+- Internship management in many colleges is handled manually using paperwork. - Manual systems can cause data loss and misplacement of records. - It is difficult to track student internship details properly. - Teachers cannot easily monitor the daily progress of students. - Communication between students and teachers is slow and inefficient. - Managing internship documents like offer letters and certificates becomes difficult. - There is no centralized platform for internship management. - Manual record keeping leads to errors and duplication of data. - Tracking which student is working in which company is complicated. - Internship approval process becomes time-consuming. - Students cannot easily check their internship status. - Teachers find it hard to verify internship activities regularly. - Managing multiple departments and classes becomes complex. - Monitoring students working in the same company or batch is difficult. - The traditional system results in inefficient management and lack of transparency.
+
+B] Objective of the System :
+- To develop a web-based Internship Tracking System. - To create a centralized platform for internship management. - To allow students to apply for internships online. - To enable students to upload internship documents digitally. - To help teachers review and approve internship applications. - To allow teachers to monitor student internship progress. - To provide a daily internship report or diary system for students. - To allow the Super Admin to manage departments and faculties. - To organize students into classes and batches efficiently. - To group students working in the same company into internship batches. - To improve communication between students and teachers. - To reduce manual paperwork and administrative workload. - To improve data storage and record management. - To ensure transparency in internship tracking. - To provide a user-friendly and efficient internship management system.
+
+2]System Design :
+
+a] Data Dictionary :
+
+ Table: users
+
+Field Name id name username email password role department_id class phone is_active created_at updated_at
+
+Data Type bigint varchar varchar varchar varchar varchar bigint enum varchar tinyint timestamp timestamp
+
+Key PK Unique Unique
+FK
+
+Description Unique user ID Full name of the user Username for login User email Encrypted password User role (super_admin, teacher, student) Department reference Class (FYBCS, SYBCS, TYBCS) Contact number Account active status Record creation time Last update time
+
+ Table: departments
+
+Field Name id name created_at updated_at
+
+Data Type Key
+
+bigint
+
+PK
+
+varchar
+
+timestamp
+
+timestamp
+
+Description Department ID Department name Record creation time Last update time
+
+ Table: teacher_classes (Faculty)
+
+Field Name id teacher_id class_name created_at updated_at
+
+Data Type bigint bigint varchar timestamp timestamp
+
+Key Description
+
+PK
+
+Record ID
+
+FK
+
+Reference to users table
+
+Assigned class
+
+Record creation
+
+Last update
+
+ Table: internships
+
+Field Name id student_id teacher_id department_id batch_id company_name duration_weeks start_date end_date status created_at updated_at
+
+Data Type bigint bigint bigint bigint bigint varchar int date date varchar timestamp timestamp
+
+Key Description
+
+PK
+
+Internship ID
+
+FK
+
+Student applying
+
+FK
+
+Assigned teacher
+
+FK
+
+Department
+
+FK
+
+Batch reference
+
+Internship company
+
+Duration in weeks
+
+Start date
+
+End date
+
+Internship status
+
+Record creation
+
+Last update
+
+ Table: Batches
+
+Field Name id company_name department_id class created_at updated_at
+
+Data Type Key
+
+bigint
+
+PK
+
+varchar
+
+bigint
+
+FK
+
+enum
+
+timestamp
+
+timestamp
+
+Description Batch ID Company name Department reference Class (FYBCS, SYBCS, TYBCS) Record creation Last update
+
+ Table: coordinator_classes
+
+Field Name id coordinator_id department_id course class capacity current_students
+
+Data Type Key
+
+bigint
+
+PK
+
+bigint
+
+FK
+
+bigint
+
+FK
+
+varchar
+
+varchar
+
+int
+
+int
+
+Description Class ID Coordinator reference Department Course name Class Total capacity Current students
+
+b] Entity Relationship Diagram:
+
+ ER Diagram :
+
+1 add
+SuperAdmin
+
+1
+
+1
+
+M
+
+add
+
+1
+
+Batch
+
+M has
+
+add
+
+Departments
+
+1
+
+1
+
+add Has has
+
+M
+
+M
+
+1
+
+Faculty
+
+1
+
+Has
+
+M
+
+1
+
+M Class
+
+M
+
+1
+
+Teacher/Coordinator 1
+1
+
+add
+
+M has
+
+M 1
+1
+
+1
+
+Student
+
+1
+
+1
+
+has
+
+has
+
+M Intern
+
+ Class Diagram:
+
+ Usecase Diagram
+
+ Activity Diagram
+
+ Sequence diagram
+
+Super Admin
+
+Super Admin
+
+Super Admin
+
+Super Admin
+
+Super Admin
+
+3] Implementation details:
+ Software and Hardware Specifications
+1) Software Requirements The Internship Tracking System is developed using modern web technologies that support efficient development and smooth system operation. The software requirements for implementing the system are as follows: 2) Operating System: Windows 10 / Windows 11 or any modern operating system capable of running a web server environment. 3) Programming Language: PHP 4) Framework: Laravel Framework (used for backend development and MVC architecture) 5) Frontend Technologies: HTML, CSS, JavaScript 6) Database Management System: MySQL 7) Web Server: Apache Server (using XAMPP) 8) Development Tools: Visual Studio Code (VS Code) 9) Web Browser: Google Chrome / Microsoft Edge / Mozilla Firefox
+
+ Hardware Requirements
+a) Processor: Intel Core i3 or higher b) RAM: Minimum 4 GB RAM (8 GB recommended) c) Storage: Minimum 20 GB free disk space d) Display: Standard monitor with minimum resolution of 1024 × 768 e) Input Devices: Keyboard and Mouse f) Network: Internet connection for accessing the web-based system
+
+4] Coding:
+<!DOCTYPE html> <html lang="{{ str_replace('_', '-', app()->getLocale()) }}"> <head>
+<meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1"> <meta name="csrf-token" content="{{ csrf_token() }}"> <title>Internship Tracking System</title> @vite(['resources/css/app.css', 'resources/js/app.js']) </head>
+<body class="text-slate-800 font-sans" style="background-color:#f4d9c3;"> <div class="min-h-screen flex flex-col">
+{{-- HEADER --}} <header class="border-b border-slate-200 shadow-sm sticky top-0 z-50" style="background-color:#8c2230;">
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center text-white"> <div> <h1 class="text-2xl font-bold tracking-tight">Internship Tracking System</h1> <p class="text-xs font-medium opacity-90"> Sangamner College Nagarpalika Arts, D. J. Malpani Commerce & B. N. Sarda Science College </p> </div>
+<div class="flex items-center gap-5"> <a href="{{ route('student.auth') }}" class="text-sm font-semibold text-white hover:text-slate-100
+transition"> Student Login
+</a> <a href="{{ route('register') }}" class="px-5 py-2 text-sm font-semibold text-white bg-indigo-600 rounded-full hover:bg-indigo-700 shadow-md transition">
+
+Register Now </a> <a href="{{ route('teacher.login') }}" class="font-semibold text-white hover:text-slate-100">
+Teacher Login </a> </div> </div> </header>
+{{-- MAIN CONTENT --}} <main class="flex-1 flex items-center justify-center p-8">
+<div class="max-w-7xl w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+{{-- LEFT SIDE: IMAGE SLIDER --}} @php
+$slides = [ asset('images/clg_1.jpg'), asset('images/clg2.jpg'), asset('images/clg3.jpg'),
+]; @endphp
+<div class="flex justify-center md:justify-start"> <div id="slider" class="w-full max-w-[480px] h-[320px] relative overflow-hidden rounded-2xl">
+@foreach($slides as $index => $slide) <img src="{{ $slide }}" class="absolute inset-0 w-full h-full object-cover rounded-2xl transition-opacity duration-1000 {{
+$index === 0 ? 'opacity-100' : 'opacity-0' }}" data-slide loading="eager"
+
+alt="College Image" > @endforeach
+</div> </div>
+{{-- RIGHT SIDE --}} <div class="space-y-5 text-left">
+<h2 class="text-5xl font-extrabold text-slate-900 leading-tight"> Welcome to <br> <span class="text-indigo-600">Digital Internship Portal</span>
+</h2> <p class="text-lg text-slate-700 max-w-xl leading-relaxed">
+Official college portal to track and manage students' internships seamlessly. </p> </div>
+</div> </main>
+{{-- FOOTER --}} <footer class="border-t border-slate-200 py-4" style="background-color:#8c2230;">
+<div class="max-w-7xl mx-auto px-4 text-center text-white"> <p class="text-xs"> © {{ now()->year }} Internship Tracking System · Sangamner College Nagarpalika Arts, D. J. Malpani Commerce & B. N. Sarda Science College </p>
+</div> </footer>
+<div id="studentHelpBot" class="fixed bottom-[6%] right-5 z-50">
+
+<div id="chatbotPanel" class="hidden w-[320px] max-w-[calc(100vw-1.5rem)] rounded-[1.4rem] border border-blue-100 bg-white shadow-2xl overflow-hidden chatbot-panel-enter">
+
+<div class="bg-gradient-to-r from-blue-600 to-indigo-600 px-4 py-3.5 text-white">
+
+<div class="flex items-start justify-between gap-3">
+
+inner">
+
+<div class="flex items-start gap-3"> <div class="relative flex h-11 w-11 items-center justify-center rounded-2xl bg-white/15 shadow-
+
+<span class="text-lg"> </span>
+
+<span class="absolute bottom-0.5 right-0.5 h-2.5 w-2.5 rounded-full border-2 border-blue-600 bgemerald-400"></span>
+</div>
+
+<div>
+
+<p class="text-xs font-semibold uppercase tracking-[0.2em] text-blue-100">Student Help Bot</p>
+
+<h3 class="text-base font-bold mt-1">Internship Portal Assistant</h3>
+
+<p class="text-[13px] text-blue-100 mt-1">Help with login, registration, approval, and website details.</p>
+
+<p class="text-[11px] text-blue-100/90 mt-1">Online now</p>
+
+</div>
+
+</div>
+
+<button id="closeChatbot" type="button" class="h-8 w-8 rounded-full bg-white/15 hover:bg-white/25 text-white text-lg leading-none">×</button>
+</div>
+
+</div>
+
+<div id="chatbotMessages" class="h-[300px] overflow-y-auto bg-slate-50 px-3.5 py-3.5 space-y-3">
+<div class="flex items-end gap-2"> <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-100 text-
+sm"> </div>
+<div>
+<div class="max-w-[85%] rounded-2xl rounded-bl-md bg-blue-600 px-3.5 py-2.5 text-[13px] textwhite shadow-sm">
+
+5] Input-Output Screens and Reports:
+ Frontend:
+
+ Backend: 1. Student :
+
+2. Teacher :
+
+3. Super Admin:
+
+6]Testing:
+
+Test Case ID TC01
+TC02
+TC03
+TC04
+TC05
+
+Test Case Name
+
+Module
+
+Super
+
+Admin
+
+Admin Login
+
+Add Department
+
+Admin
+
+Add Faculty under Department
+
+Admin
+
+Add Class under Faculty
+
+Admin
+
+Assign Teacher Admin to
+
+Preconditions Test Steps
+
+Admin account exists
+Admin logged in
+Department exists
+Faculty exists
+Teacher and class exist
+
+1. Open login page 2. Enter admin email and password 3. Click login 1. Go to Department section 2. Click Add Department 3. Enter department name 4. Click Save 1. Select department 2. Click Add Faculty 3. Enter faculty details 4. Save 1. Select faculty 2. Click Add Class 3. Enter class name 4. Save 1. Open class management
+
+Expected Result
+Super Admin dashboard should open successfully
+Department should be added to the system
+Faculty should be created under the selected department
+Class should be added under the selected faculty
+Teacher should be
+
+Class
+TC06 Student Registration
+TC07 Student Login
+TC08 Apply for Internship
+TC09 Teacher Login
+TC10 Approve Internship Request
+
+Student
+
+Student not registered
+
+Student
+
+Student account exists
+
+Student
+
+Student logged in
+
+Teacher
+
+Teacher account exists
+
+Teacher
+
+Internship Request submitted
+
+2. Select class 3. Choose teacher 4. Click Assign 1. Open registration page 2. Enter student details 3. Submit form 1. Open login page 2. Enter email and password 3. Click login 1. Go to internship apply page 2. Enter company name and internship details 3. Submit request 1. Open login page 2. Enter teacher credentials 3. Click login 1. Login as teacher 2. Open internship
+
+assigned to the selected class
+Student account should be created successfully
+Student dashboard should open
+Internship request should be stored and sent to teacher
+Teacher dashboard should open
+Internship request status should change to
+
+TC11 Reject Internship Request
+
+Teacher
+
+Internship request submitted
+
+TC12 Assign Batch Number
+
+Teacher
+
+Internship request approved
+
+TC13 Upload Offer Student Letter
+
+Internship approved
+
+TC14 Submit Daily Internship Diary
+
+Student
+
+Internship started
+
+TC15 Upload Completion Certificate
+
+Student
+
+Internship completed
+
+requests 3. Click Approve 1. Login as teacher 2. View internship requests 3. Click Reject 1. Select approved students 2. Assign batch number 3. Save 1. Login 2. Open upload documents section 3. Upload offer letter 4. Submit 1. Login 2. Open diary section 3. Enter daily work description 4. Submit 1. Login 2. Upload completion certificate 3. Submit
+
+Approved
+Internship request status should change to Rejected
+Batch should be assigned (Same Company  Same Batch)
+Offer letter should be uploaded successfully
+Diary entry should be saved in database
+Completion certificate should be stored successfully
+
+7] Advantages and Future Enhancement of the System:
+ Advantages:
+a. Centralized management of all student internship records in one system. b. Easy tracking of student internship progress by teachers. c. Reduces paperwork by storing data digitally d. Students can submit daily internship diaries online. e. Faster communication through announcements and notifications. f. Improves transparency between students, teachers, and admin g. Quick access to reports and internship details. h. Better organization of departments, teachers, and batches.
+ Disadvantages:
+a. equires internet connection to access the system. b. System failure or bugs may affect data access. c. Users need basic technical knowledge to operate the system. d. Data security risks if the system is not properly protected. e. Dependence on the system may cause issues during downtime. f. Training may be required for teachers and students. g. Regular maintenance and updates are necessary.
+
+8] Bibliography and References:
+1. Software Engineering ­ Roger S. Pressman, McGraw-Hill Education.
+2. Software Engineering ­ Ian Sommerville, Pearson Education. 3. Laravel Official Documentation ­ https://laravel.com/docs 4. PHP Official Documentation ­ https://www.php.net 5. MySQL Documentation ­ https://dev.mysql.com/doc 6. Visual Studio Code Documentation ­ https://code.visualstudio.com 7. XAMPP Official Website ­ https://www.apachefriends.org 8. W3Schools ­ https://www.w3schools.com 9. Stack Overflow ­ https://stackoverflow.com 10. OOSE (Object Oriented Software Engineering)
+
+
